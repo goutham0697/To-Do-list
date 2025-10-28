@@ -1,6 +1,7 @@
 # Todo App
 
 A simple Todo application built with FastAPI backend and a web interface.
+#test
 
 ## Features
 
@@ -18,11 +19,13 @@ A simple Todo application built with FastAPI backend and a web interface.
 ## Running the Application
 
 1. Install dependencies:
+
    ```bash
    pip install fastapi uvicorn
    ```
 
 2. Start the server:
+
    ```bash
    uvicorn backend.main:app --reload
    ```
@@ -44,6 +47,7 @@ A simple Todo application built with FastAPI backend and a web interface.
 ## Development
 
 The application uses:
+
 - FastAPI for the web framework
 - Pydantic for data validation
 - JSON file storage for persistence
