@@ -2,12 +2,7 @@
 
 A simple Todo application built with FastAPI backend and a web interface.
 
-## Features
 
-- Create, read, update, and delete todo tasks
-- Mark tasks as complete/incomplete
-- Web interface to view tasks
-- REST API with automatic documentation
 
 ## Structure
 
